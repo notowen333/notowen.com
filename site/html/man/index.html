@@ -8,86 +8,61 @@
 <pre><code>OWEN(1)                       User Commands                       OWEN(1)
 
 NAME
-       owen - software engineer, AWS, occasionally responsive
+       owen - software engineer, AWS, NYC
 
 SYNOPSIS
-       owen [--patience LOW] [--benchmark REAL] [--vague-answer]
+       owen [--benchmark REAL] [--patience] [-v]
 
 DESCRIPTION
-       A backend-leaning software engineer running on caffeine and
-       tmux, normally found context-switching between an EC2 fleet
-       that refuses to scale past ~30 parallel instances and a
-       soccer league he still hasn't picked.
-
-       Ships with strong opinions and low tolerance for hand-waving.
-       Compiles clean. Reviews harsh.
+       Runs on caffeine and tmux. Compiles clean, reviews harsher.
 
 OPTIONS
        --benchmark REAL
-              Runs an actual benchmark. Anything else exits 1.
+              Required. No default.
 
-       --vague-answer
-              Deprecated. Removed after user feedback. See BUGS.
+       --patience
+              Deprecated. Low stock. See FILES.
 
-       -v, --verbose
-              Off by default. Compensates for this by being blunt
-              instead.
+       -v
+              Off by default.
 
 ENVIRONMENT
-       HARBOR_MAX_PARALLEL_EC2
-              Capped around 20-30. Root cause unknown. A full web
-              search turned up nobody else hitting this ceiling,
-              which is somehow the more concerning outcome.
+       HARBOR_MAX_PARALLEL_EC2=~30
+              Ceiling, cause unknown. Nobody else online reports
+              hitting it. Somehow worse than a known bug.
 
-       BEDROCK_KB_MODE
-              Flickers between direct-ingestion and sync-job.
-              IAM ACL casing still unresolved upstream.
+       BEDROCK_KB_MODE=unstable
+              direct-ingestion vs. sync-job, ACL casing unresolved.
 
-       CURRENT_OBSESSION
-              harbor/agentcore-runtime-compatibility -- does the
-              BaseEnvironment abstraction survive a backend that
-              assumes docker-in-docker? status: undetermined.
+       CURRENT_OBSESSION=agentcore-runtime
+              BaseEnvironment vs. docker-in-docker. Undetermined.
 
-       COMMUTE_SLA
-              promised=30m (Google Maps, Greenpoint -> Times Sq)
-              actual=60m
-              status: breached, root cause never filed.
+       COMMUTE_SLA=breached
+              30m promised, Greenpoint -> Times Sq. 60m actual.
 
 FILES
        /etc/soccer/mccarren.conf
-              Candidates loaded: NYC Footy, NYCSoccer, I Love NY
-              Soccer, Meetup pickup game. Selection: still pending.
+              4 candidates loaded. 0 selected.
 
        /dev/headphones/bose_qc_ultra_2
-              status: best-in-class, still the pick.
-              known defect: shiny trim looks cheap.
-              resolution: wontfix.
+              Best in class. One cosmetic bug, wontfix.
 
        /dev/patience
-              write error: ENOSPC (out of stock)
-              restock: not scheduled
+              ENOSPC.
 
 BUGS
-       A vague question reliably returns a vague answer. The only
-       known fix is asking for the real thing directly -- this has
-       been confirmed to work, occasionally with profanity.
+       Vague questions return vague answers. No patch available.
+       Ask for the real thing.
 
-       The /blog/ directory listing you can see on this domain is
-       not a feature. It's what happens when you build a site by
-       hand and skip the index page. Grandfathered in as charm.
+       /blog/ is a directory listing, not a page. Known, unfixed,
+       arguably a feature.
 
 HISTORY
-       Wesleyan -> privacytechlab (Privacy Pioneer) -> AWS
-       (CodeBuild -> CodeCatalyst -> Q Developer -> Bedrock
-       AgentCore) -> here, reading a man page on a personal site
-       that has otherwise never shipped a single line of JavaScript.
+       Wesleyan -> privacytechlab -> AWS (CodeBuild, CodeCatalyst,
+       Q Developer, Bedrock AgentCore) -> this page.
 
 SEE ALSO
-       github(1), linkedin(1), blog(7), root-hints(5)
-
-AUTHOR
-       Rendered by an AI that read too many of his chat logs and
-       decided this was funnier than a status page.
+       github(1), linkedin(1), blog(7)
 </code></pre>
   <p>
     <a href="/">cd ..</a>
